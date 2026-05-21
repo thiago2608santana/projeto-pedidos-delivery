@@ -1,0 +1,43 @@
+id_pedido,data_pedido,cliente_nome,restaurante,categoria_restaurante,bairro_entrega,valor_pedido,taxa_entrega,tempo_entrega_min,forma_pagamento,avaliacao,status
+1,2024-02-01,Ana Silva,Pizza do Tio,Pizzaria,Centro,65.90,7.50,42,Cartão,5,Entregue
+2,01/02/2024,João Santos,Burger Express,Hamburgueria,Vila Nova,48.00,5.00,35,PIX,4,Entregue
+3,2024-02-01,Maria Costa,Sushi House,Japonesa,Jardim das Flores,128.50,12.00,55,Cartão de Crédito,,Entregue
+4,2024-02-02,Pedro Lima,Açaí Tropical,Açaí/Sobremesas,Bela Vista,32.00,4.50,250,Pix,2,Entregue
+5,2024-02-02,Ana Silva,Pizza do Tio,Pizzaria,Centro,65.90,7.50,42,Cartão,5,Entregue
+6,2024-02-02,Carlos Mendes,Pastel da Esquina,Salgados,Setor Sul,28.50,4.00,-15,Dinheiro,4,Entregue
+7,2024-02-03,Beatriz Souza,Cantina Italiana,Italiana,Parque das Águas,-89.00,8.00,48,PIX,3,Entregue
+8,2024-02-03,Ricardo Alves,Tacos del Sol,Mexicana,,55.00,6.50,38,Cartão,4,Entregue
+9,2024-02-03,Patrícia Gomes,Comida da Vovó,Brasileira,Centro,42.00,5.50,32,pix,5,Entregue
+10,03/02/2024,Lucas Ferreira,pizza do tio,pizzaria,Vila Nova,72.00,7.50,45,CARTÃO,4,E
+11,2024-02-04,Juliana Rocha,Burger Express,Hamburgueria,Jardim das Flores,55.00,5.00,40,PIX,5,Entregue
+12,2024-02-04,Fernando Dias,Sushi House,Japonesa,Bela Vista,145.00,12.00,62,Cartão,4,Entregue
+13,2024-02-04,Camila Barbosa,Açaí Tropical,AÇAÍ/SOBREMESAS,Setor Sul,38.00,4.50,28,Dinheiro,5,Entregue
+14,04/02/2024,Roberto Cunha,Pastel da Esquina,Salgados,Parque das Águas,22.00,4.00,25,Pix,3,E
+15,2024-02-05,Larissa Pinto,Cantina Italiana,Italiana,Centro,98.00,8.00,52,Cartão de Crédito,4,Entregue
+16,2024-02-05,Marcos Vieira,Tacos del Sol,Mexicana,Vila Nova,68.00,6.50,180,PIX,1,Cancelado
+17,2024-02-05,Sandra Oliveira,Comida da Vovó,Brasileira,Jardim das Flores,52.00,5.50,38,Cartão,,Entregue
+18,2024-02-06,Diego Martins,Pizza do Tio,PIZZARIA,Bela Vista,82.00,7.50,48,pix,4,Entregue
+19,2024-02-01,Ana Silva,Pizza do Tio,Pizzaria,Centro,65.90,7.50,42,Cartão,5,Entregue
+20,06/02/2024,Tatiana Ramos,Burger Express,Hamburgueria,Setor Sul,42.00,5.00,33,DINHEIRO,4,E
+21,2024-02-06,Paulo Henrique,Sushi House,Japonesa,Parque das Águas,168.00,12.00,58,Cartão,5,Entregue
+22,2024-02-07,Vanessa Cardoso,Açaí Tropical,Açaí/Sobremesas,Centro,28.50,4.50,22,PIX,4,Entregue
+23,2024-02-07,Eduardo Castro,Pastel da Esquina,Salgados,Vila Nova,35.00,4.00,310,Cartão,1,Cancelado
+24,2024-02-07,Helena Moreira,Cantina Italiana,Italiana,Jardim das Flores,112.00,8.00,55,Pix,5,Entregue
+25,07/02/2024,Gustavo Lima,Tacos del Sol,Mexicana,Bela Vista,62.00,6.50,42,Cartão de Crédito,4,E
+26,2024-02-08,Bianca Nunes,Comida da Vovó,brasileira,Setor Sul,48.00,5.50,35,PIX,4,Entregue
+27,2024-02-08,Felipe Araujo,Pizza do Tio,Pizzaria,Parque das Águas,75.00,7.50,50,Cartão,3,Entregue
+28,2024-02-08,Carolina Freitas,Burger Express,Hamburgueria,Centro,52.00,5.00,,Pix,5,Entregue
+29,2024-02-09,Antonio Pereira,Sushi House,Japonesa,Vila Nova,135.00,12.00,65,Cartão,4,Entregue
+30,09/02/2024,Luciana Mendonça,Açaí Tropical,Açaí/Sobremesas,Jardim das Flores,32.50,4.50,30,DINHEIRO,5,E
+31,2024-02-09,Rafael Teixeira,Pastel da Esquina,Salgados,Bela Vista,25.00,4.00,28,PIX,3,Entregue
+32,2024-02-10,Mariana Coelho,Cantina Italiana,Italiana,,105.00,8.00,52,Cartão,4,Entregue
+33,2024-02-10,Bruno Cavalcanti,Tacos del Sol,Mexicana,Setor Sul,58.00,6.50,40,Pix,,Entregue
+34,2024-02-10,Renata Almeida,Comida da Vovó,Brasileira,Parque das Águas,45.00,5.50,32,Cartão de Crédito,5,Entregue
+35,10/02/2024,José Carlos,Pizza do Tio,Pizzaria,Centro,68.00,7.50,46,CARTÃO,4,E
+36,2024-02-11,Amanda Ribeiro,Burger Express,Hamburgueria,Vila Nova,49.00,5.00,38,PIX,4,Entregue
+37,2024-02-11,Leonardo Santos,Sushi House,Japonesa,Jardim das Flores,158.00,12.00,60,Cartão,5,Entregue
+38,2024-02-11,Cristiane Souza,Açaí Tropical,Açaí/Sobremesas,Bela Vista,29.00,4.50,25,pix,4,Entregue
+39,2024-02-12,Marcelo Costa,Pastel da Esquina,Salgados,Setor Sul,30.00,4.00,-8,Dinheiro,3,Entregue
+40,12/02/2024,João Santos,Burger Express,Hamburgueria,Vila Nova,48.00,5.00,35,PIX,4,Entregue
+41,2024-02-12,Patricia Santos,Cantina Italiana,Italiana,Parque das Águas,95.00,8.00,50,Cartão,,Entregue
+42,2024-02-13,Fábio Ribeiro,Tacos del Sol,Mexicana,Centro,62.00,6.50,420,PIX,1,Cancelado
